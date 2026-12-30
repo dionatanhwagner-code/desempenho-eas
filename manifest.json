@@ -10,7 +10,7 @@
         "codificacao": "base64",
         "sha256": "5023a506118682e73e95088fe7d2bd84ded597fedc6fbb3444d6e79d6c68b3f2",
         "tamanho": 315740,
-        "notas": "Primeira publicação oficial pelo atualizador (beta)"
+        "notas": "Primeira publicação oficial pelo atualizador"
       }
     },
     "sessoes_licenca": {
@@ -22,7 +22,7 @@
         "codificacao": "base64",
         "sha256": "95d9a51672f7641929e1aa8f7eee77c5c47fe88067f9a8e2569b862655e58839",
         "tamanho": 104776,
-        "notas": "Primeira publicação oficial pelo atualizador (beta)"
+        "notas": "Primeira publicação oficial pelo atualizador"
       }
     },
     "m2_super_licenca": {
@@ -34,7 +34,7 @@
         "codificacao": "base64",
         "sha256": "af9fc9a6c23f0e7633f6dcddd9b63e87e7a0a08eb3060d9dc8ca3a0c3c483aba",
         "tamanho": 95634,
-        "notas": "Primeira publicação oficial pelo atualizador (beta)"
+        "notas": "Primeira publicação oficial pelo atualizador"
       }
     }
   }
