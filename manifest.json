@@ -5,12 +5,36 @@
       "nome": "Sentinela (licença)",
       "arquivo_instalado": "Sentinela_Licenca.ex5",
       "beta": {
-        "versao": 17,
-        "ensaio": true,
-        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Sentinela_Licenca_17_ensaio.ex5",
-        "sha256": "edc2e7afb7809eb5c39e055b1b355fc72757d5adf0b1e61b08b83d00a188e978",
-        "tamanho": 150,
-        "notas": "Arquivo de ensaio (nao e EA de verdade) - teste de download no PC do Jonhy"
+        "versao": 16,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Sentinela_Licenca_16.ex5.b64",
+        "codificacao": "base64",
+        "sha256": "5023a506118682e73e95088fe7d2bd84ded597fedc6fbb3444d6e79d6c68b3f2",
+        "tamanho": 315740,
+        "notas": "Primeira publicação oficial pelo atualizador (beta)"
+      }
+    },
+    "sessoes_licenca": {
+      "nome": "Sessões (licença)",
+      "arquivo_instalado": "Sessoes_Licenca.ex5",
+      "beta": {
+        "versao": 4,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Sessoes_Licenca_4.ex5.b64",
+        "codificacao": "base64",
+        "sha256": "95d9a51672f7641929e1aa8f7eee77c5c47fe88067f9a8e2569b862655e58839",
+        "tamanho": 104776,
+        "notas": "Primeira publicação oficial pelo atualizador (beta)"
+      }
+    },
+    "m2_super_licenca": {
+      "nome": "M2 Super (licença)",
+      "arquivo_instalado": "M2_Super_Licenca.ex5",
+      "beta": {
+        "versao": 2,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_2.ex5.b64",
+        "codificacao": "base64",
+        "sha256": "af9fc9a6c23f0e7633f6dcddd9b63e87e7a0a08eb3060d9dc8ca3a0c3c483aba",
+        "tamanho": 95634,
+        "notas": "Primeira publicação oficial pelo atualizador (beta)"
       }
     }
   }
