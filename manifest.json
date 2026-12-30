@@ -1,3 +1,16 @@
 {
-  "produtos": {}
+  "atualizado_em": "2026-12-30",
+  "produtos": {
+    "sentinela_licenca": {
+      "nome": "Sentinela (licença)",
+      "arquivo_instalado": "Sentinela_Licenca.ex5",
+      "beta": {
+        "versao": 17,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Sentinela_Licenca_17_ensaio.ex5",
+        "sha256": "edc2e7afb7809eb5c39e055b1b355fc72757d5adf0b1e61b08b83d00a188e978",
+        "tamanho": 150,
+        "notas": "Arquivo de ensaio (nao e EA de verdade) - teste de download no PC do Jonhy"
+      }
+    }
+  }
 }
