@@ -6,6 +6,7 @@
       "arquivo_instalado": "Sentinela_Licenca.ex5",
       "beta": {
         "versao": 17,
+        "ensaio": true,
         "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Sentinela_Licenca_17_ensaio.ex5",
         "sha256": "edc2e7afb7809eb5c39e055b1b355fc72757d5adf0b1e61b08b83d00a188e978",
         "tamanho": 150,
