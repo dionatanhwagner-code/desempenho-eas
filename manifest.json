@@ -45,20 +45,20 @@
       "nome": "M2 Super (licença)",
       "arquivo_instalado": "M2_Super_Licenca.ex5",
       "beta": {
-        "versao": 3,
-        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_3.ex5.b64",
+        "versao": 4,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_4.ex5.b64",
         "codificacao": "base64",
-        "sha256": "f1814712dd04c2e2a7c393a48a0eeb7940ced2db64cccf63e120aad343cdbee1",
-        "tamanho": 102610,
-        "notas": "Fechamento manual no positivo conta como take; contador do dia recontado ao abrir"
+        "sha256": "f364512fb854a989088cc2aa9f728d7ac406c8443886057f073dc2b41242a43e",
+        "tamanho": 104494,
+        "notas": "Fechamento manual no positivo conta como take; estatística TP só direto"
       },
       "stable": {
-        "versao": 3,
-        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_3.ex5.b64",
+        "versao": 4,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_4.ex5.b64",
         "codificacao": "base64",
-        "sha256": "f1814712dd04c2e2a7c393a48a0eeb7940ced2db64cccf63e120aad343cdbee1",
-        "tamanho": 102610,
-        "notas": "Fechamento manual no positivo conta como take; contador do dia recontado ao abrir"
+        "sha256": "f364512fb854a989088cc2aa9f728d7ac406c8443886057f073dc2b41242a43e",
+        "tamanho": 104494,
+        "notas": "Fechamento manual no positivo conta como take; estatística TP só direto"
       }
     }
   }
