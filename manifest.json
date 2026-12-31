@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30",
+  "atualizado_em": "2026-12-31",
   "produtos": {
     "sentinela_licenca": {
       "nome": "Sentinela (licença)",
@@ -45,20 +45,20 @@
       "nome": "M2 Super (licença)",
       "arquivo_instalado": "M2_Super_Licenca.ex5",
       "beta": {
-        "versao": 2,
-        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_2.ex5.b64",
+        "versao": 3,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_3.ex5.b64",
         "codificacao": "base64",
-        "sha256": "af9fc9a6c23f0e7633f6dcddd9b63e87e7a0a08eb3060d9dc8ca3a0c3c483aba",
-        "tamanho": 95634,
-        "notas": "Primeira publicação oficial pelo atualizador"
+        "sha256": "f1814712dd04c2e2a7c393a48a0eeb7940ced2db64cccf63e120aad343cdbee1",
+        "tamanho": 102610,
+        "notas": "Fechamento manual no positivo conta como take; contador do dia recontado ao abrir"
       },
       "stable": {
-        "versao": 2,
-        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_2.ex5.b64",
+        "versao": 3,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/M2_Super_Licenca_3.ex5.b64",
         "codificacao": "base64",
-        "sha256": "af9fc9a6c23f0e7633f6dcddd9b63e87e7a0a08eb3060d9dc8ca3a0c3c483aba",
-        "tamanho": 95634,
-        "notas": "Primeira publicação oficial pelo atualizador"
+        "sha256": "f1814712dd04c2e2a7c393a48a0eeb7940ced2db64cccf63e120aad343cdbee1",
+        "tamanho": 102610,
+        "notas": "Fechamento manual no positivo conta como take; contador do dia recontado ao abrir"
       }
     }
   }
