@@ -90,6 +90,13 @@
         "sha256": "96c8e7f6419039dae1a09409c08986cf43c58410caca33912fc0eb15e70990f8",
         "tamanho": 92156635,
         "notas": "Abre em 01/01/2027"
+      },
+      "stable": {
+        "versao": 9,
+        "url": "https://github.com/dionatanhwagner-code/desempenho-eas/releases/download/dashboard-9/DashboardEAs_9.exe",
+        "sha256": "96c8e7f6419039dae1a09409c08986cf43c58410caca33912fc0eb15e70990f8",
+        "tamanho": 92156635,
+        "notas": "Abre em 01/01/2027"
       }
     }
   }
