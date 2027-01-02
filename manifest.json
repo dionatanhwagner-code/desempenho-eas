@@ -80,6 +80,17 @@
         "tamanho": 63194,
         "notas": "Primeira publicação pelo atualizador"
       }
+    },
+    "dashboard": {
+      "nome": "Dashboard",
+      "arquivo_instalado": "DashboardEAs.exe",
+      "beta": {
+        "versao": 8,
+        "url": "https://github.com/dionatanhwagner-code/desempenho-eas/releases/download/dashboard-8/DashboardEAs_8.exe",
+        "sha256": "5925272a15d648413f935b42463384c17469a451a42abb8a40b2c7ce070ea8f0",
+        "tamanho": 92154249,
+        "notas": "Abre em 01/01/2027"
+      }
     }
   }
 }
