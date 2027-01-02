@@ -60,6 +60,26 @@
         "tamanho": 107352,
         "notas": "Botão ON/OFF (entra desligado) e Segurança 50% do lucro"
       }
+    },
+    "linha_do_equador_licenca": {
+      "nome": "Linha do Equador (licença)",
+      "arquivo_instalado": "Linha_Do_Equador_Licenca.ex5",
+      "beta": {
+        "versao": 1,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Linha_Do_Equador_Licenca_1.ex5.b64",
+        "codificacao": "base64",
+        "sha256": "a068e749a0217e6622051f4190d7a0df74a1748f8ce02f8f4146019499a9fec5",
+        "tamanho": 63194,
+        "notas": "Primeira publicação pelo atualizador"
+      },
+      "stable": {
+        "versao": 1,
+        "url": "https://raw.githubusercontent.com/dionatanhwagner-code/desempenho-eas/main/arquivos/Linha_Do_Equador_Licenca_1.ex5.b64",
+        "codificacao": "base64",
+        "sha256": "a068e749a0217e6622051f4190d7a0df74a1748f8ce02f8f4146019499a9fec5",
+        "tamanho": 63194,
+        "notas": "Primeira publicação pelo atualizador"
+      }
     }
   }
 }
